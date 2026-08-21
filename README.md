@@ -67,3 +67,7 @@ npx cypress open
 
 - **Aziz ur Rehman** - *Initial work* - [Aziz ur Rehman](https://github.com/azizrehman123)
 
+## QA Test Note
+
+This section was added by Reflex for QA testing.
+
